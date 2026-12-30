@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arnav Dipty Shiriskar | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+  <span class="brand profile_name">Arnav Dipty Shiriskar</span>
+  <nav class="topmenu">
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Project Details</a>
+    <a href="#recommendations">Recommendations</a>
+  </nav>
+</header>
+<main>
+  <section id="about">
+    <img src="images/profile.jpg" alt="Arnav Dipty Shiriskar">
+    <div>
+      <h1 class="my-name">Hi, I'm Arnav Dipty Shiriskar! 👋</h1>
+      <p>I am a second-year Metallurgical and Materials Engineering student at NITK. I enjoy Python, coding, hands-on projects and tech tinkering, and I am comfortable working with machines and equipment.</p>
+    </div>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="grid skills">
+      <li class="skill"><img src="images/html5.svg" alt=""><b>HTML</b><span>Web basics</span></li>
+      <li class="skill"><img src="images/javascript.svg" alt=""><b>JavaScript</b><span>Web basics</span></li>
+      <li class="skill"><img src="images/css3.svg" alt=""><b>CSS3</b><span>Web basics</span></li>
+      <li class="skill"><img src="images/python.svg" alt=""><b>Python</b><span>Main interest</span></li>
+      <li class="skill"><img src="images/arduino.svg" alt=""><b>Arduino</b><span>Drone project</span></li>
+      <li class="skill"><img src="images/sketching.svg" alt=""><b>Sketching</b><span>Hobby</span></li>
+    </ul>
+  </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="project-card"><h3>Chatbot (sample)</h3><ul><li>Website with an IBM Watson Assistant chatbot for an automobile client.</li></ul></article>
+    <article class="project-card"><h3>Sentiment Analyzer (sample)</h3><ul><li>Review sentiment analysis for an online store using IBM NLU.</li></ul></article>
+    <article class="project-card"><h3>Fashion Website (sample)</h3><ul><li>Multi-page shop with a cart and Stripe payments.</li></ul></article>
+    <article class="project-card"><h3>3D-Printed Polyurethane Skull</h3><ul><li>Presented a polyurethane skull model at Engineer 2026 for Metamorph, explaining its link to bio-polymers and medical use.</li></ul></article>
+    <article class="project-card"><h3>Arduino Drone</h3><ul><li>Built a drone and gained Arduino programming experience along the way.</li></ul></article>
+    <article class="project-card"><h3>Seaweed-Derived ZnO Review</h3><ul><li>A literature review comparing three papers on making zinc oxide nanoparticles from seaweed.</li></ul></article>
+
+  </section>
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <div class="grid" id="list">
+      <blockquote class="recommendation">Arnav learns quickly and is a great team player.<cite>Sample (from demo)</cite></blockquote>
+      <blockquote class="recommendation">Arnav goes the extra step to get things right.<cite>Sample (from demo)</cite></blockquote>
+      <blockquote class="recommendation">Arnav is a committed teammate who would be an asset anywhere.<cite>Sample (from demo)</cite></blockquote>
+      <blockquote class="recommendation">“Arnav picks up new tools quickly and is happy to get his hands dirty.”<cite>Sample Classmate</cite></blockquote>
+      <blockquote class="recommendation">“He explains technical ideas in a way that visitors can follow.”<cite>Sample Teammate</cite></blockquote>
+      <blockquote class="recommendation">“Curious, practical and dependable on project work.”<cite>Sample Mentor</cite></blockquote>
+    </div>
+    <form id="form">
+      <h3>Leave a Recommendation</h3>
+      <input id="name" placeholder="Name (Optional)" aria-label="Name">
+      <textarea id="text" rows="7" placeholder="Message" aria-label="Message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+</main>
+<a class="home iconbutton" href="#top" title="Home" aria-label="Home">&#8962;</a>
+<div id="popup" role="status" hidden><p>Recommendation added. Thank you!</p><button type="button" id="close">Close</button></div>
+<script src="script.js"></script>
+</body>
+</html>

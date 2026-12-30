@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,sans-serif;line-height:1.6;color:#182430;background:#eef2f5}
+header{position:sticky;top:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;padding:1rem 2rem;background:#12314f;color:#fff}
+.brand{font-weight:700;font-size:1.2rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem}
+nav a{color:#fff;text-decoration:none}
+nav a:hover,nav a:focus-visible{font-weight:700;text-decoration:underline}
+main{max-width:920px;margin:auto;padding:0 1.25rem}
+section{padding:2rem 0;scroll-margin-top:5rem}
+h2{border-bottom:3px solid #c9772b;padding-bottom:.25rem}
+#about{display:flex;flex-wrap:wrap;align-items:center;gap:2rem}
+#about img{width:160px;height:160px;border-radius:50%;object-fit:cover}
+#about div{flex:1;min-width:240px}
+.my-name{margin:0;color:#722f37;font-size:2.4rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;padding:0;margin:0}
+.skills{grid-template-columns:repeat(auto-fit,minmax(120px,1fr));list-style:none;text-align:center}
+.skills li,article,blockquote{margin:0;background:#fff;border:1px solid #d3dce4;border-radius:6px;padding:1rem}
+.skills img{display:block;width:48px;height:48px;margin:0 auto .5rem}
+cite{display:block;margin-top:.5rem;font-weight:700}
+form{display:grid;gap:.4rem;max-width:480px;margin-top:1.5rem}
+input,textarea,button{font:inherit;padding:.5rem}
+button{background:#722f37;color:#fff;border:0;border-radius:4px;cursor:pointer}
+#popup{position:fixed;right:1rem;bottom:1rem;background:#fff;border:2px solid #722f37;border-radius:6px;padding:1rem}
+#popup[hidden]{display:none}
+#popup p{margin-top:0}
+
+/* demo theme */
+body{background:#fff;font-family:"Trebuchet MS",sans-serif}
+header{background:#722f37}
+main{max-width:1000px}
+h2,.my-name{color:#722f37;border:0}
+h2{font-size:2.2rem}
+#about img{width:240px;height:240px}
+section{border-bottom:8px solid #722f37}
+.skills b,.skills span{display:block}
+article{border:0;border-bottom:1px solid #ccc;border-radius:0;box-shadow:none}
+#projects article h3{margin:0}
+#projects{display:flex;flex-direction:column}
+blockquote{font-style:italic;border-color:#999}
+form{margin:2rem auto}
+button{background:#fff;color:#722f37;border:1px solid #722f37;justify-self:center;padding:.5rem 2.5rem}
+.home{position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;background:#722f37;color:#fff;font-size:1.6rem;line-height:44px;text-align:center;text-decoration:none}
+#popup{bottom:5rem}
+.profile_name { color: #ffffff; font-size: 1.5rem; }
+.topmenu a:hover { font-weight: bold; text-decoration: underline; }
